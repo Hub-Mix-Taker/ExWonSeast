@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: "Pretendard", "Noto Sans KR", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  input,
+  select,
+  label,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+}
+
+/* Custom subtle scrollbar for realistic terms scroll container and airplane cabin map */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@keyframes cat-pop {
+  0% { transform: scale(0.5) translateY(30px); opacity: 0; }
+  70% { transform: scale(1.06) translateY(-4px); opacity: 1; }
+  100% { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+.animate-cat-pop {
+  animation: cat-pop 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes cat-rise {
+  0% { transform: translateY(100%); opacity: 0.4; }
+  75% { transform: translateY(-6px); opacity: 1; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.animate-cat-rise {
+  animation: cat-rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cat-breathe {
+  0%, 100% { transform: translateY(0) scaleY(1); }
+  50% { transform: translateY(-2px) scaleY(1.018); }
+}
+
+.animate-cat-breathe {
+  animation: cat-breathe 3.4s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+@keyframes cat-blink {
+  0%, 92%, 100% { transform: scaleY(0); }
+  96% { transform: scaleY(1); }
+}
+
+.animate-cat-blink {
+  animation: cat-blink 4.6s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes cat-ear-twitch {
+  0%, 84%, 92%, 100% { transform: rotate(0deg); }
+  86% { transform: rotate(-7deg); }
+  89% { transform: rotate(3deg); }
+}
+
+.animate-cat-ear-twitch {
+  animation: cat-ear-twitch 5.2s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+@keyframes cat-tail-swish {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(10deg); }
+}
+
+.animate-cat-tail {
+  animation: cat-tail-swish 2.4s ease-in-out infinite;
+  transform-origin: 18% 72%;
+}
+
+@keyframes cat-leg-stride-a {
+  0%, 100% { transform: rotate(-16deg); }
+  50% { transform: rotate(18deg); }
+}
+
+@keyframes cat-leg-stride-b {
+  0%, 100% { transform: rotate(18deg); }
+  50% { transform: rotate(-16deg); }
+}
+
+.animate-leg-a {
+  animation: cat-leg-stride-a 0.62s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.animate-leg-b {
+  animation: cat-leg-stride-b 0.62s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+@keyframes cat-walk-bob {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-2.5px); }
+}
+
+.animate-cat-bob {
+  animation: cat-walk-bob 0.31s ease-in-out infinite;
+}
+
+@keyframes credits-roll {
+  0% {
+    transform: translateY(62vh);
+  }
+  100% {
+    transform: translateY(-102%);
+  }
+}
+
+.animate-credits-roll {
+  animation: credits-roll 8.8s linear forwards;
+}

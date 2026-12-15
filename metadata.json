@@ -1,0 +1,6 @@
+{
+  "name": "SeatCatch - 대한항공 좌석 지정 실전 시뮬레이터",
+  "description": "실제 대한항공 예매 및 사전 좌석 배정 프로세스와 100% 동일한 환경을 구현한 실전 시뮬레이터. 밀리초 단위 속도 측정과 실시간 좌석 경쟁 시스템으로 실전 좌석 선점을 완벽 훈련합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
